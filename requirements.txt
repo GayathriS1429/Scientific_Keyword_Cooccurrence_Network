@@ -1,0 +1,14 @@
+
+# Data manipulation and numerical operations
+pandas
+numpy
+
+# Weighted network construction and analysis
+networkx
+
+# Data visualization
+matplotlib
+
+# Jupyter notebook execution
+jupyter
+ipykernel
